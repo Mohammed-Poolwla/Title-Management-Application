@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "src/index.ts",
   "scripts": {
-    "dev": "nodemon src/index.ts",
+    "dev": "node init && nodemon src/index.ts",
     "client": "yarn --cwd client start",
-    "dev-all": "concurrently \"yarn dev\" \"yarn client\"",
+    "dev-all": "node init && concurrently \"yarn dev\" \"yarn client\"",
     "test": "echo \"Run 'yarn test-all' to test both backend and client\"",
     "test-client": "yarn --cwd client test",
     "test-backend": "yarn test",
